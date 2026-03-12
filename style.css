@@ -1,0 +1,49 @@
+body {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+}
+
+#chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 80px);
+    grid-template-rows: repeat(8, 80px);
+}
+
+.square {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.light { background: #f0d9b5; }
+.dark  { background: #b58863; }
+
+.square.selected {
+    outline: 4px solid red;
+}
+
+.square img {
+    width: 65px;
+    height: 65px;
+    cursor: pointer;
+}
+
+.panel {
+    margin-left: 20px;
+}
+
+.panel button {
+    width: 140px;
+    height: 45px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
